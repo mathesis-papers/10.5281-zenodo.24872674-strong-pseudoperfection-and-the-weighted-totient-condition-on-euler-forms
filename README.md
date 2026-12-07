@@ -5,13 +5,15 @@
 McCormack and Zelinsky's Questions 44 and 45 (arXiv:2312.11661v4, Section 4, p. 19) both have the answer ‘strong’: strong pseudoperfection and the weighted totient condition each hold for a proportion O(X^(-1/4)) of Euler-form integers up to X. A shared prime-factor obstruction gives numerator bounds of order X^(3/4)/log X. The full and odd Euler-form counts have leading constants pi^2/12 and pi^2/16 relative to X/log X.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.24872675](https://doi.org/10.5281/zenodo.24872675)
+- Concept DOI: [https://doi.org/10.5281/zenodo.24872674](https://doi.org/10.5281/zenodo.24872674)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [mccormack-zelinsky-2023-question-44](https://mathesis-omega-research.apps.chrono-ai.fun/papers/mccormack-zelinsky-2023-question-44?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Strong pseudoperfection and the weighted totient condition on Euler forms: answering McCormack and Zelinsky. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/mccormack-zelinsky-2023-question-44?version=2
+Haobo Ma, Wenlin Zhang (2026). Strong pseudoperfection and the weighted totient condition on Euler forms: answering McCormack and Zelinsky. Mathesis, version 2. https://doi.org/10.5281/zenodo.24872675
 
 ## Statement progress
 
