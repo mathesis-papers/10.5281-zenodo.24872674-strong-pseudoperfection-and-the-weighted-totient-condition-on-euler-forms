@@ -1,0 +1,8 @@
+Positive integers through 20000: independent Euler-form classifications agree.
+Positive integers through 400: complementary orbit sums agree with direct subset enumeration.
+Euler forms: 2119 (2 with prime exponent at least five).
+Euler forms in the complementary-divisor set: 31.
+Witnessed integers: 468, 720, 1620, 1872, 2448, 2548, 2880, 3700, 4176, 5200, 5328, 5508, 6480, 7488, 7632, 8784, 8820, 9396, 9792, 11520, 11700, 11988, 12816, 13968, 14544, 14580, 14800, 15300, 16272, 16704, 16848
+Euler forms allowed by the prime-power obstruction: 250.
+The allowed count is at most 5 X^(3/4) for every integer 1 <= X <= 20000.
+The weighted inequality is not tested by these finite counts.

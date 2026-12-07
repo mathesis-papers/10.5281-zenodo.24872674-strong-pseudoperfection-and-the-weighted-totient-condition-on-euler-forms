@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 76115,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "ddfa2fe904ad2bca7006308bc17125b9daa785d877f52ab5b103cfb4dcde7f3d",
+      "sha256": "ddfa2fe904ad2bca7006308bc17125b9daa785d877f52ab5b103cfb4dcde7f3d"
+    },
+    "source": {
+      "bytes": 8876,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "8ac77e7f0d2907afb1389ea831313651448160c8b858a87bc4ed36edbc7b5ecf",
+      "sha256": "8ac77e7f0d2907afb1389ea831313651448160c8b858a87bc4ed36edbc7b5ecf"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "McCormack and Zelinsky's Questions 44 and 45 (arXiv:2312.11661v4, Section 4, p. 19) both have the answer ‘strong’: strong pseudoperfection and the weighted totient condition each hold for a proportion O(X^(-1/4)) of Euler-form integers up to X. A shared prime-factor obstruction gives numerator bounds of order X^(3/4)/log X. The full and odd Euler-form counts have leading constants pi^2/12 and pi^2/16 relative to X/log X.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "dc44a77dcd06fef386d395ef43e4d94a8f7b7788",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/dc44a77dcd06fef386d395ef43e4d94a8f7b7788/D5/S3/Arith/Abundancy/StrongPseudoperfectEulerDensity.lean#L422"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 76115,
+      "sha256": "ddfa2fe904ad2bca7006308bc17125b9daa785d877f52ab5b103cfb4dcde7f3d",
+      "url": "/api/v1/collected-papers/mccormack-zelinsky-2023-question-44/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-06T20:52:11.180190344Z",
+    "record": "mccormack-zelinsky-2023-question-44",
+    "repository_name": "10.5281-zenodo.24872674-strong-pseudoperfection-and-the-weighted-totient-condition-on-euler-forms",
+    "source": {
+      "bytes": 8876,
+      "sha256": "8ac77e7f0d2907afb1389ea831313651448160c8b858a87bc4ed36edbc7b5ecf",
+      "url": "/api/v1/collected-papers/mccormack-zelinsky-2023-question-44/files/source?version=2"
+    },
+    "title": "Strong pseudoperfection and the weighted totient condition on Euler forms: answering McCormack and Zelinsky",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-06T20:52:11.180190344Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "mccormack-zelinsky-2023-question-44"
+  }
+}

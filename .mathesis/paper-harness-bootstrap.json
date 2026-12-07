@@ -1,0 +1,56 @@
+{
+  "harness_revision": "7eccaaf39cfc136b7ac516f7017cc637c55c3c5f",
+  "initial_files": {
+    ".github/workflows/paper-proof.yml": {
+      "mode": "100644",
+      "sha256": "483660db89755030771b65ce7e842ed198e212223d1c39be8f92f0c50229dc11"
+    },
+    ".github/workflows/paper-publish.yml": {
+      "mode": "100644",
+      "sha256": "9f050750f54488955c2311d2c1a05a0c5e2ab4ad60ea30c9af37fe98ecccfb24"
+    },
+    "lean/.gitignore": {
+      "mode": "100644",
+      "sha256": "a69e5dd24957c94585eb2805f2354cf6ad466526891d8b5cfd2c07a2b75fd9b2"
+    },
+    "lean/PROOF_SUBMISSION.md": {
+      "mode": "100644",
+      "sha256": "71467582762e1e38664ce62f07604ad8daee260bfc13ee4d90762a32567baade"
+    },
+    "lean/PROPOSITION.md": {
+      "mode": "100644",
+      "sha256": "2623c4020d1a73ff67f167aa7faa519804ecfe6a31db0834673bc4ae67ea3711"
+    },
+    "lean/README.md": {
+      "mode": "100644",
+      "sha256": "15ff1a123e6653e7bfd95ec0a206fdaf80130a3d558b2898b1accedc3637fe05"
+    },
+    "lean/environment/lake-manifest.json": {
+      "mode": "100644",
+      "sha256": "1bb9bfa56d042f2064d7a53a80f643e9cb1c9104bc1447a26153c267179922ed"
+    },
+    "lean/environment/lakefile.toml": {
+      "mode": "100644",
+      "sha256": "955328a13ab3502ad02eae34a5944807286d2cf003a6ae4b4930823759a7f39b"
+    },
+    "lean/environment/lean-toolchain": {
+      "mode": "100644",
+      "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    "lean/targets.json": {
+      "mode": "100644",
+      "sha256": "f5859ffbb0ca846a7f05ca8fcb4cda4e997e298189ff50e00712c174b6e9a242"
+    }
+  },
+  "manuscript": {
+    "repository": "mathesis-papers/10.5281-zenodo.24872674-strong-pseudoperfection-and-the-weighted-totient-condition-on-euler-forms",
+    "sha256": {
+      "pdf": "ddfa2fe904ad2bca7006308bc17125b9daa785d877f52ab5b103cfb4dcde7f3d",
+      "source": "8ac77e7f0d2907afb1389ea831313651448160c8b858a87bc4ed36edbc7b5ecf"
+    },
+    "version": 2,
+    "work": "mccormack-zelinsky-2023-question-44"
+  },
+  "profile": "mathlib",
+  "schema": "mathesis.paper-harness-bootstrap.v1"
+}
