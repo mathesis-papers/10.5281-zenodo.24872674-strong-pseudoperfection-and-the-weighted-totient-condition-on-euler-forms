@@ -1,6 +1,9 @@
 {
   "doi": "10.5281/zenodo.24872675",
-  "reading": {},
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.24872674-strong-pseudoperfection-and-the-weighted-totient-condition-on-euler-forms/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.24872674-strong-pseudoperfection-and-the-weighted-totient-condition-on-euler-forms/zh/"
+  },
   "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24872674-strong-pseudoperfection-and-the-weighted-totient-condition-on-euler-forms",
   "schema": "mathesis.materials.v1",
   "site_url": "https://papers.trureturing.org/10.5281-zenodo.24872674-strong-pseudoperfection-and-the-weighted-totient-condition-on-euler-forms/",
